@@ -1,5 +1,5 @@
 package com.example.randomquotegenerator
-
+import androidx.compose.foundation.layout.Box
 import android.content.ClipData
 import android.content.ClipboardManager
 import android.content.Context
